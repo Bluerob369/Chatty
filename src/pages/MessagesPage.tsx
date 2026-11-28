@@ -7,10 +7,10 @@ import EmptyChatState from '../components/messages/EmptyChatState'
 import type { ChatMessage, Conversation } from '../types/chat'
 
 const conversations: Conversation[] = [
-  { id: 'alex', username: 'Alex', initials: 'A', avatar: '/avatars/alex.svg', online: true },
-  { id: 'sarah', username: 'Sarah', initials: 'S', avatar: '/avatars/sarah.svg', online: true },
-  { id: 'ethan', username: 'Ethan', initials: 'E', avatar: '/avatars/ethan.svg', online: false },
-  { id: 'jordan', username: 'Jordan', initials: 'J', avatar: '/avatars/jordan.svg', online: false },
+  { id: 'alex', username: 'Alex', initials: 'A', avatar: `${import.meta.env.BASE_URL}avatars/alex.svg`, online: true },
+  { id: 'sarah', username: 'Sarah', initials: 'S', avatar: `${import.meta.env.BASE_URL}avatars/sarah.svg`, online: true },
+  { id: 'ethan', username: 'Ethan', initials: 'E', avatar: `${import.meta.env.BASE_URL}avatars/ethan.svg`, online: false },
+  { id: 'jordan', username: 'Jordan', initials: 'J', avatar: `${import.meta.env.BASE_URL}avatars/jordan.svg`, online: false },
 ]
 
 const initialUnreadCounts: Record<string, number> = {
